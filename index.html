@@ -37,7 +37,7 @@
         <!-- Logo o Nombre de la Marca -->
         <a class="navbar-brand" href="#">
           <img
-            src="assets/images/logoh.png"
+            src="assets/images/logoh.webp"
             alt="Logo Rancho la bendición"
             class="img-fluid"
           />
@@ -63,21 +63,21 @@
               <a class="nav-link active" aria-current="page" href="#">Inicio</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">Glampings</a>
+              <a class="nav-link" href="pages/glampings.html">Glampings</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">Restaurante</a>
+              <a class="nav-link" href="pages/restaurante.html">Restaurante</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">Bar</a>
+              <a class="nav-link" href="pages/bar.html">Bar</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">Contacto</a>
+              <a class="nav-link" href="#contacto">Contacto</a>
             </li>
           </ul>
           <!-- Botón de acción adicional (Call to action) -->
           <div class="d-flex ms-lg-3 mt-3 mt-lg-0">
-            <button class="btn w-100" type="button">RESERVAR</button>
+            <a href="pages/reservar.html" class="btn w-100">RESERVAR</a>
           </div>
         </div>
       </div>
@@ -87,15 +87,21 @@
     <main>
       <!-- Sección Hero (Destacada) -->
       <section class="bg-light hero">
-        <div class="hero-content">
-          <h1 class="hero-h1">Bienvenidos a Rancho la Bendición</h1>
-          <p class="hero-p">
-            Un oasis campestre con restaurante buffet, glamping de lujo y
-            actividades en la naturaleza en Ixtlahuacán de los Membrillos
-          </p>
-          <div class="d-flex justify-content-center gap-3">
-            <a href="#" class="btn">Reservar Glamping</a>
-            <a href="#" class="btn btn-secondary-RB">Explorar el Restaurante</a>
+        <div class="container">
+          <div class="hero-content">
+            <h1 class="hero-h1">Bienvenidos a Rancho la Bendición</h1>
+            <p class="hero-p">
+              Un oasis campestre con restaurante buffet, glamping de lujo y
+              actividades en la naturaleza en Ixtlahuacán de los Membrillos
+            </p>
+            <div class="hero-actions">
+              <a href="pages/reservar.html?servicio=glamping" class="btn"
+                >Reservar Glamping</a
+              >
+              <a href="pages/restaurante.html" class="btn btn-secondary-RB"
+                >Explorar el Restaurante</a
+              >
+            </div>
           </div>
         </div>
       </section>
@@ -104,49 +110,909 @@
       <section class="py-5">
         <div class="container py-4">
           <div class="row g-4 text-center">
-            <!-- Tarjeta 1 -->
+            <!-- Tarjeta 1: Glamping -->
             <div class="col-md-4">
               <div class="card h-100 shadow-sm border-0 rounded-4">
                 <div class="card-body-RB">
-                  <div class="img-card img-restaurant">
-                  </div>
-                  <h3 class="card-h3">Restaurante Buffet</h3>
+                  <div class="img-card img-glamping"></div>
+                  <h3 class="card-h3">Glamping de Lujo</h3>
                   <p class="card-p">
-                    Deléitate con el menú campestre que te ofrecemos en nuestro restaurante 
+                    Duerme en la naturaleza con la comodidad de un hotel, sin dejar el campo
                   </p>
-                  <a href="#" class="btn btn-secondary-RB">Ver más</a>
+                  <a href="pages/glampings.html" class="btn btn-secondary-RB"
+                    >Ver glampings</a
+                  >
                 </div>
               </div>
             </div>
 
-            <!-- Tarjeta 2 -->
+            <!-- Tarjeta 2: Restaurante -->
             <div class="col-md-4">
               <div class="card h-100 shadow-sm border-0 rounded-4">
                 <div class="card-body-RB">
-                  <div class="img-card img-restaurant">
-                  </div>
+                  <div class="img-card img-restaurant"></div>
                   <h3 class="card-h3">Restaurante Buffet</h3>
                   <p class="card-p">
-                    Deléitate con el menú campestre que te ofrecemos en nuestro restaurante 
+                    Buffet ranchero con música en vivo, todos los domingos de
+                    8:00 a.m. a 12:00 p.m.
                   </p>
-                  <a href="#" class="btn btn-secondary-RB">Ver más</a>
+                  <a href="pages/restaurante.html" class="btn btn-secondary-RB"
+                    >Ver restaurante</a
+                  >
                 </div>
               </div>
             </div>
 
-            <!-- Tarjeta 3 -->
+            <!-- Tarjeta 3: Bar -->
             <div class="col-md-4">
               <div class="card h-100 shadow-sm border-0 rounded-4">
                 <div class="card-body-RB">
-                  <div class="img-card img-restaurant">
-                  </div>
-                  <h3 class="card-h3">Restaurante Buffet</h3>
+                  <div class="img-card img-bar"></div>
+                  <h3 class="card-h3">Bar</h3>
                   <p class="card-p">
-                    Deléitate con el menú campestre que te ofrecemos en nuestro restaurante 
+                    Bebidas y coctelería para cerrar el día en el rancho
                   </p>
-                  <a href="#" class="btn btn-secondary-RB">Ver más</a>
+                  <a href="pages/bar.html" class="btn btn-secondary-RB"
+                    >Ver bar</a
+                  >
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección de Actividades y Experiencias en el Rancho -->
+      <section id="actividades" class="actividades-section py-5">
+        <div class="container py-4">
+          <div class="actividades-header text-center">
+            <span class="mapa-etiqueta">
+              <i class="bi bi-trees me-1"></i>Experiencias al aire libre
+            </span>
+            <h2 class="mapa-h2">Actividades en el Rancho</h2>
+            <p class="actividades-intro">
+              Además del glamping y el restaurante buffet, en Rancho la
+              Bendición puedes vivir un día completo de campo en familia con
+              actividades para todas las edades.
+            </p>
+          </div>
+
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+            <!-- 1. Montar a caballo -->
+            <div class="col">
+              <article class="actividad-card">
+                <div class="actividad-icon">
+                  <i class="bi bi-compass-fill"></i>
+                </div>
+                <h3 class="actividad-h3">Paseos a caballo</h3>
+                <p class="actividad-p">
+                  Monta a caballo y recorre las áreas verdes del rancho
+                  rodeado de naturaleza.
+                </p>
+              </article>
+            </div>
+
+            <!-- 2. Recoger huevos -->
+            <div class="col">
+              <article class="actividad-card">
+                <div class="actividad-icon">
+                  <i class="bi bi-basket2-fill"></i>
+                </div>
+                <h3 class="actividad-h3">Huevos orgánicos</h3>
+                <p class="actividad-p">
+                  Niñas y niños pueden recolectar sus propios huevos orgánicos
+                  directo en el gallinero.
+                </p>
+              </article>
+            </div>
+
+            <!-- 3. Animales de granja -->
+            <div class="col">
+              <article class="actividad-card">
+                <div class="actividad-icon">
+                  <i class="bi bi-heart-fill"></i>
+                </div>
+                <h3 class="actividad-h3">Animales de granja</h3>
+                <p class="actividad-p">
+                  Convive de cerca con nuestros animales de granja en un
+                  ambiente tranquilo y familiar.
+                </p>
+              </article>
+            </div>
+
+            <!-- 4. Motos y cuatrimotos eléctricas -->
+            <div class="col">
+              <article class="actividad-card">
+                <div class="actividad-icon">
+                  <i class="bi bi-lightning-charge-fill"></i>
+                </div>
+                <h3 class="actividad-h3">Motos y cuatrimotos eléctricas</h3>
+                <p class="actividad-p">
+                  Diversión sobre ruedas en motos y cuatrimotos eléctricas,
+                  silenciosas y amigables con el entorno.
+                </p>
+              </article>
+            </div>
+
+            <!-- 5. Piscar ciruela en temporada -->
+            <div class="col">
+              <article class="actividad-card">
+                <div class="actividad-top">
+                  <div class="actividad-icon">
+                    <i class="bi bi-tree-fill"></i>
+                  </div>
+                  <span class="actividad-badge">En temporada</span>
+                </div>
+                <h3 class="actividad-h3">Pisca de ciruela</h3>
+                <p class="actividad-p">
+                  Disfruta la cosecha campestre piscando ciruelas frescas
+                  directo del árbol en temporada.
+                </p>
+              </article>
+            </div>
+
+            <!-- 6. Juegos infantiles -->
+            <div class="col">
+              <article class="actividad-card">
+                <div class="actividad-icon">
+                  <i class="bi bi-emoji-smile-fill"></i>
+                </div>
+                <h3 class="actividad-h3">Juegos infantiles</h3>
+                <p class="actividad-p">
+                  Área de juegos al aire libre pensada para que niñas y niños
+                  se diviertan con seguridad.
+                </p>
+              </article>
+            </div>
+
+            <!-- 7. Zona de pesca -->
+            <div class="col">
+              <article class="actividad-card">
+                <div class="actividad-icon">
+                  <i class="bi bi-water"></i>
+                </div>
+                <h3 class="actividad-h3">Zona de pesca</h3>
+                <p class="actividad-p">
+                  Relájate junto a nuestro estanque y disfruta de una tarde de
+                  pesca en el rancho.
+                </p>
+              </article>
+            </div>
+
+            <!-- 8. Ruedo profesional -->
+            <div class="col">
+              <article class="actividad-card">
+                <div class="actividad-icon">
+                  <i class="bi bi-award-fill"></i>
+                </div>
+                <h3 class="actividad-h3">Ruedo profesional</h3>
+                <p class="actividad-p">
+                  Ruedo con dimensiones profesionales dentro de las
+                  instalaciones de Rancho la Bendición.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Llamado a Posadas y Eventos Especiales -->
+          <div class="eventos-banner">
+            <div>
+              <h3 class="eventos-banner-h3">
+                ¿Planeas una posada o evento especial?
+              </h3>
+              <p class="eventos-banner-p mb-0">
+                Reserva Rancho la Bendición para tus celebraciones familiares,
+                posadas o reuniones privadas en la naturaleza.
+              </p>
+            </div>
+            <a href="pages/reservar.html?servicio=eventos" class="btn mapa-btn">
+              <i class="bi bi-calendar-heart me-2"></i>Cotizar evento
+            </a>
+          </div>
+
+          <!-- Galería fotográfica de actividades y vida en el rancho -->
+          <div id="galeria-actividades" class="actividades-galeria">
+            <div class="actividades-galeria-head text-center">
+              <h3 class="actividades-galeria-h3">Galería del Rancho</h3>
+              <p class="actividades-galeria-sub">
+                Conoce nuestras instalaciones, animales y el ambiente campestre
+                de Rancho la Bendición. Haz clic en cualquier foto para
+                ampliarla.
+              </p>
+            </div>
+
+            <div class="actividades-galeria-grid">
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-ruedo.webp"
+                data-caption="Ruedo profesional con vista a la laguna y montañas"
+              >
+                <img
+                  src="assets/images/rancho-ruedo.webp"
+                  alt="Ruedo profesional en Rancho la Bendición con vista a las montañas"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Ruedo profesional</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-paseo-caballo.webp"
+                data-caption="Paseos a caballo guiados por las áreas verdes del rancho"
+              >
+                <img
+                  src="assets/images/rancho-paseo-caballo.webp"
+                  alt="Paseo a caballo en Rancho la Bendición junto a los agaves"
+                  class="galeria-pos-top"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Paseos a caballo</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-cuatrimotos.webp"
+                data-caption="Cuatrimotos y vehículos eléctricos todoterreno en el rancho"
+              >
+                <img
+                  src="assets/images/rancho-cuatrimotos.webp"
+                  alt="Vehículo todoterreno y cuatrimoto eléctrica bajo los árboles"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Cuatrimotos eléctricas</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-caballerizas.webp"
+                data-caption="Caballerizas y áreas de convivencia con caballos"
+              >
+                <img
+                  src="assets/images/rancho-caballerizas.webp"
+                  alt="Caballerizas de Rancho la Bendición con caballos"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Caballerizas</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-granja.webp"
+                data-caption="Convivencia cercana con nuestros animales de granja"
+              >
+                <img
+                  src="assets/images/rancho-granja.webp"
+                  alt="Burrito y animales de granja en Rancho la Bendición"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Animales de granja</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-aviario.webp"
+                data-caption="Aviario al aire libre con periquitos y aves del rancho"
+              >
+                <img
+                  src="assets/images/rancho-aviario.webp"
+                  alt="Aviario con periquitos al atardecer en Rancho la Bendición"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Aviario del rancho</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-ciruelos.webp"
+                data-caption="Huerta de árboles de ciruela en Rancho la Bendición"
+              >
+                <img
+                  src="assets/images/rancho-ciruelos.webp"
+                  alt="Árboles de ciruela en el camino del rancho"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Huerta de ciruelos</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-agaves.webp"
+                data-caption="Paisaje agavero y montañas de Ixtlahuacán de los Membrillos"
+              >
+                <img
+                  src="assets/images/rancho-agaves.webp"
+                  alt="Campos de agave azul y montañas en Rancho la Bendición"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Paisaje agavero</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-caballos.webp"
+                data-caption="Caballos en el corral del rancho"
+              >
+                <img
+                  src="assets/images/rancho-caballos.webp"
+                  alt="Caballo blanco en el corral de Rancho la Bendición"
+                  class="galeria-pos-top"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Corral y caballos</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-caballo-bailador.webp"
+                data-caption="Tradición ecuestre en Rancho la Bendición"
+              >
+                <img
+                  src="assets/images/rancho-caballo-bailador.webp"
+                  alt="Jinete montando caballo bailador en Rancho la Bendición"
+                  class="galeria-pos-top"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Tradición ecuestre</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-musica.webp"
+                data-caption="Ambiente familiar y música ranchera al aire libre"
+              >
+                <img
+                  src="assets/images/rancho-musica.webp"
+                  alt="Música en vivo bajo los árboles en Rancho la Bendición"
+                  class="galeria-pos-top"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Música y ambiente</span>
+              </button>
+
+              <button
+                type="button"
+                class="galeria-item"
+                data-src="assets/images/rancho-letrero.webp"
+                data-caption="Bienvenidos a Rancho la Bendición en Ixtlahuacán de los Membrillos"
+              >
+                <img
+                  src="assets/images/rancho-letrero.webp"
+                  alt="Letrero de madera Rancho la Bendición en árbol"
+                  loading="lazy"
+                />
+                <span class="galeria-item-label">Rancho la Bendición</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Lightbox para ver fotos en grande -->
+          <div
+            id="ranchoLightbox"
+            class="rancho-lightbox"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Visor de fotos de Rancho la Bendición"
+            hidden
+          >
+            <button
+              type="button"
+              class="lightbox-close"
+              id="lightboxClose"
+              aria-label="Cerrar visor"
+            >
+              <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+            <button
+              type="button"
+              class="lightbox-nav prev"
+              id="lightboxPrev"
+              aria-label="Foto anterior"
+            >
+              <i class="bi bi-chevron-left" aria-hidden="true"></i>
+            </button>
+            <figure class="lightbox-figure">
+              <img id="lightboxImg" src="" alt="" />
+              <figcaption id="lightboxCaption"></figcaption>
+            </figure>
+            <button
+              type="button"
+              class="lightbox-nav next"
+              id="lightboxNext"
+              aria-label="Siguiente foto"
+            >
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Banner de Bebidas Artesanales en Nuestra Barra -->
+      <section id="barra-artesanal" class="aliados-section py-5">
+        <div class="container">
+          <div class="aliados-head text-center">
+            <span class="mapa-etiqueta">
+              <i class="bi bi-cup-straw me-1"></i>En nuestra barra
+            </span>
+            <h2 class="aliados-h2">Sabores artesanales de la casa</h2>
+          </div>
+
+          <div class="row row-cols-1 row-cols-md-3 g-4 align-items-stretch">
+            <!-- Sotol 1709 -->
+            <div class="col">
+              <article class="aliado-card aliado-card-media">
+                <div class="aliado-photo">
+                  <img
+                    src="assets/images/sotol-1709.webp"
+                    alt="Botella de Sotol 1709 Desierto"
+                    class="aliado-photo-center"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="aliado-body">
+                  <span class="aliado-badge"
+                    >Denominación de Origen · Chihuahua</span
+                  >
+                  <h3 class="aliado-title">Sotol 1709</h3>
+                  <p class="aliado-desc">
+                    Destilado artesanal premium 100% puro de planta
+                    <em>Dasylirion</em> en expresiones
+                    <strong>Región Sierra</strong> (pino, azahar y menta) y
+                    <strong>Región Desierto</strong> (barro húmedo, jamaica y
+                    humo).
+                  </p>
+                  <div class="aliado-footer">
+                    <a
+                      href="https://www.instagram.com/sotol1709/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="aliado-link"
+                    >
+                      <i class="bi bi-instagram me-1"></i>@sotol1709
+                    </a>
+                    <a href="pages/bar.html#sotol-1709" class="aliado-sublink">
+                      Notas de cata &rarr;
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Cerveza Artesanal Rancho La Bendición (Serela Lab) -->
+            <div class="col">
+              <article class="aliado-card aliado-card-media">
+                <div class="aliado-photo">
+                  <img
+                    src="assets/images/cerveza-duo.webp"
+                    alt="Cerveza Artesanal Rancho La Bendición IPA y Stout"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="aliado-body">
+                  <span class="aliado-badge"
+                    >Serela Lab · Top 99 Revista CAVA</span
+                  >
+                  <h3 class="aliado-title">
+                    Cerveza Artesanal Rancho La Bendición
+                  </h3>
+                  <p class="aliado-desc">
+                    Venta exclusiva en el rancho en dos estilos artesanales:
+                    <strong>IPA</strong> (fresca, cítrica y balanceada) y
+                    <strong>STOUT</strong> (oscura, tostada y de sabores
+                    profundos).
+                  </p>
+                  <div class="aliado-footer">
+                    <a href="pages/bar.html#cerveza" class="aliado-link">
+                      <i class="bi bi-cup-straw me-1"></i>Ver estilos y maridaje
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Hidromiel Tradicional Apinea (Serela Lab) -->
+            <div class="col">
+              <article class="aliado-card aliado-card-media">
+                <div class="aliado-photo">
+                  <img
+                    src="assets/images/hidromiel-apinea.webp"
+                    alt="Copa de Hidromiel Tradicional Apinea elaborada por Serela Lab"
+                    class="aliado-photo-top"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="aliado-body">
+                  <span class="aliado-badge"
+                    >Serela Lab · 7.5% Alc. Vol.</span
+                  >
+                  <h3 class="aliado-title">Hidromiel Tradicional Apinea</h3>
+                  <p class="aliado-desc">
+                    Hidromiel tradicional gasificada elaborada artesanalmente en
+                    Guadalajara con <strong>miel multiflora mexicana</strong>:
+                    dorada, semidulce, refrescante y con ligeros matices
+                    cítricos.
+                  </p>
+                  <div class="aliado-footer">
+                    <a href="pages/bar.html#hidromiel" class="aliado-link">
+                      <i class="bi bi-droplet-half me-1"></i>Ver ficha técnica
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <p class="aliados-legal text-center mb-0">
+            Venta y consumo de bebidas alcohólicas exclusivo para mayores de 18
+            años. Evita el exceso.
+          </p>
+        </div>
+      </section>
+
+      <!-- Sección de Testimonios (Opiniones de Google Maps) -->
+      <section id="testimonios" class="testimonios-section py-5">
+        <div class="container py-4">
+          <div class="actividades-header text-center">
+            <span class="mapa-etiqueta">
+              <i class="bi bi-star-fill me-1"></i>Opiniones en Google Maps
+            </span>
+            <h2 class="mapa-h2">Lo que dicen nuestros visitantes</h2>
+            <p class="actividades-intro">
+              Reseñas reales de familias y viajeros que han visitado Rancho la
+              Bendición.
+            </p>
+          </div>
+
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <!-- Opinión 1 -->
+            <div class="col">
+              <article class="testimonio-card">
+                <div class="testimonio-top">
+                  <div
+                    class="testimonio-stars"
+                    aria-label="Calificación: 5 de 5 estrellas"
+                  >
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <span class="testimonio-tag">Experiencia familiar</span>
+                </div>
+                <blockquote class="testimonio-quote">
+                  &ldquo;¡Hermoso lugar! Visítenlo y vivan una experiencia
+                  inolvidable. Unos paisajes hermosos, atención y servicio
+                  excelente. Mi familia y yo la pasamos increíble. Recomendado
+                  100%.&rdquo;
+                </blockquote>
+                <div class="testimonio-footer">
+                  <i class="bi bi-geo-alt-fill"></i>
+                  <span>Opinión en Google Maps</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Opinión 2 -->
+            <div class="col">
+              <article class="testimonio-card">
+                <div class="testimonio-top">
+                  <div
+                    class="testimonio-stars"
+                    aria-label="Calificación: 5 de 5 estrellas"
+                  >
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <span class="testimonio-tag">Buffet Ranchero</span>
+                </div>
+                <blockquote class="testimonio-quote">
+                  &ldquo;Tienen desayuno buffet tipo rancho, tortillas a mano,
+                  todo delicioso: la comida, el ambiente, los animalitos. Creo
+                  que es una excelente opción como salida familiar cerca de
+                  Guadalajara, para estar en contacto con la naturaleza.&rdquo;
+                </blockquote>
+                <div class="testimonio-footer">
+                  <i class="bi bi-geo-alt-fill"></i>
+                  <span>Local Guide · Google Maps</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Opinión 3 -->
+            <div class="col">
+              <article class="testimonio-card">
+                <div class="testimonio-top">
+                  <div
+                    class="testimonio-stars"
+                    aria-label="Calificación: 5 de 5 estrellas"
+                  >
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <span class="testimonio-tag">Caballos y Cuatrimotos</span>
+                </div>
+                <blockquote class="testimonio-quote">
+                  &ldquo;Excelente lugar para pasar en familia, muy agradable,
+                  los caballos preciosos, el lugar muy instagrameable, ideal
+                  para relajarte y pasar en familia. ¡Las cuatrimotos están
+                  padrísimas!&rdquo;
+                </blockquote>
+                <div class="testimonio-footer">
+                  <i class="bi bi-geo-alt-fill"></i>
+                  <span>Opinión en Google Maps</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Opinión 4 -->
+            <div class="col">
+              <article class="testimonio-card">
+                <div class="testimonio-top">
+                  <div
+                    class="testimonio-stars"
+                    aria-label="Calificación: 5 de 5 estrellas"
+                  >
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <span class="testimonio-tag">Comida y Bar</span>
+                </div>
+                <blockquote class="testimonio-quote">
+                  &ldquo;¡100% recomendado! Excelentes paisajes, la comida
+                  riquísima. La cerveza de miel no dejen de probarla.&rdquo;
+                </blockquote>
+                <div class="testimonio-footer">
+                  <i class="bi bi-geo-alt-fill"></i>
+                  <span>Opinión en Google Maps</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Opinión 5 -->
+            <div class="col">
+              <article class="testimonio-card">
+                <div class="testimonio-top">
+                  <div
+                    class="testimonio-stars"
+                    aria-label="Calificación: 5 de 5 estrellas"
+                  >
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <span class="testimonio-tag">Granja y Ambiente</span>
+                </div>
+                <blockquote class="testimonio-quote">
+                  &ldquo;Muy amables, lugar muy bonito, buena comida, es una
+                  buena experiencia para conocer una granja o rancho con sus
+                  animales, espacios y ambiente.&rdquo;
+                </blockquote>
+                <div class="testimonio-footer">
+                  <i class="bi bi-geo-alt-fill"></i>
+                  <span>Opinión en Google Maps</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Opinión 6 -->
+            <div class="col">
+              <article class="testimonio-card">
+                <div class="testimonio-top">
+                  <div
+                    class="testimonio-stars"
+                    aria-label="Calificación: 5 de 5 estrellas"
+                  >
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <span class="testimonio-tag">Naturaleza y Noches</span>
+                </div>
+                <blockquote class="testimonio-quote">
+                  &ldquo;Hermosas vistas, clima excelente, cielo estrellado,
+                  sonidos extraordinarios... Aire fresco y puro. Aroma
+                  incomparable.&rdquo;
+                </blockquote>
+                <div class="testimonio-footer">
+                  <i class="bi bi-geo-alt-fill"></i>
+                  <span>Opinión en Google Maps</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="text-center mt-4 pt-2">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Rancho+la+Bendici%C3%B3n,+20.357036110509053,-103.22937412385674"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn testimonio-maps-btn"
+            >
+              <i class="bi bi-google me-2"></i>Ver más opiniones en Google Maps
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección de Ubicación (Mapa) -->
+      <section id="ubicacion" class="mapa-section mapa-section-light py-5">
+        <div class="container py-4">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5 text-center text-lg-start">
+              <span class="mapa-etiqueta">
+                <i class="bi bi-geo-alt-fill me-1"></i>Ubicación
+              </span>
+              <h2 class="mapa-h2">Encuéntranos en Rancho la Bendición</h2>
+              <p class="mapa-p">
+                Te esperamos en Ixtlahuacán de los Membrillos, Jalisco. Ven a
+                disfrutar de un día rodeado de naturaleza, gastronomía
+                campestre y glamping.
+              </p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=20.357036110509053,-103.22937412385674"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn mapa-btn"
+              >
+                <i class="bi bi-map me-2"></i>Abrir en Google Maps
+              </a>
+            </div>
+            <div class="col-lg-7">
+              <div class="mapa-wrapper">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3740.6266630383666!2d-103.22937412385674!3d20.357036110509053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842f470033f603e7%3A0x8388bbcc43c3082d!2sRancho%20la%20Bendici%C3%B3n!5e0!3m2!1ses-419!2smx!4v1796671783383!5m2!1ses-419!2smx"
+                  title="Ubicación de Rancho la Bendición en Google Maps"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección de Contacto -->
+      <section id="contacto" class="contacto-section py-5">
+        <div class="container py-4">
+          <div class="actividades-header text-center">
+            <span class="mapa-etiqueta">
+              <i class="bi bi-chat-dots-fill me-1"></i>Contacto
+            </span>
+            <h2 class="mapa-h2">Comunícate con Rancho la Bendición</h2>
+            <p class="actividades-intro">
+              Escríbenos al área que necesites o contáctanos directo por
+              WhatsApp. Con gusto te atendemos.
+            </p>
+          </div>
+
+          <div class="row row-cols-1 row-cols-md-2 g-4">
+            <!-- WhatsApp / Teléfono oficial -->
+            <div class="col">
+              <article class="contacto-card">
+                <div class="contacto-head">
+                  <div class="contacto-icon">
+                    <i class="bi bi-whatsapp"></i>
+                  </div>
+                  <h3 class="contacto-h3">WhatsApp y Teléfono</h3>
+                </div>
+                <p class="contacto-p">
+                  Atención directa para dudas rápidas, horarios del buffet y
+                  disponibilidad.
+                </p>
+                <div class="contacto-links">
+                  <a
+                    href="https://wa.me/523321838466?text=Hola%20Rancho%20la%20Bendici%C3%B3n%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contacto-link"
+                  >
+                    +52 33 2183 8466
+                  </a>
+                  <a href="tel:+523321838466" class="contacto-sublink">
+                    <i class="bi bi-telephone me-1"></i>Llamar ahora
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Reservaciones -->
+            <div class="col">
+              <article class="contacto-card">
+                <div class="contacto-head">
+                  <div class="contacto-icon">
+                    <i class="bi bi-calendar-check-fill"></i>
+                  </div>
+                  <h3 class="contacto-h3">Reservaciones</h3>
+                </div>
+                <p class="contacto-p">
+                  Glamping Pareja, mesas para el buffet dominical, posadas y
+                  eventos especiales.
+                </p>
+                <div class="contacto-links">
+                  <a
+                    href="mailto:reservaciones@rancholabendicion.com.mx"
+                    class="contacto-link"
+                  >
+                    reservaciones<wbr />@rancholabendicion.com.mx
+                  </a>
+                  <a href="pages/reservar.html" class="contacto-sublink">
+                    <i class="bi bi-arrow-right-circle me-1"></i>Formulario de
+                    reservación
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Contacto General -->
+            <div class="col">
+              <article class="contacto-card">
+                <div class="contacto-head">
+                  <div class="contacto-icon">
+                    <i class="bi bi-envelope-fill"></i>
+                  </div>
+                  <h3 class="contacto-h3">Contacto General</h3>
+                </div>
+                <p class="contacto-p">
+                  Información general del rancho, actividades, visitas en grupo
+                  y comentarios.
+                </p>
+                <div class="contacto-links">
+                  <a
+                    href="mailto:contacto@rancholabendicion.com.mx"
+                    class="contacto-link"
+                  >
+                    contacto<wbr />@rancholabendicion.com.mx
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Administración -->
+            <div class="col">
+              <article class="contacto-card">
+                <div class="contacto-head">
+                  <div class="contacto-icon">
+                    <i class="bi bi-building-fill"></i>
+                  </div>
+                  <h3 class="contacto-h3">Administración</h3>
+                </div>
+                <p class="contacto-p">
+                  Facturación, proveedores, convenios y asuntos administrativos.
+                </p>
+                <div class="contacto-links">
+                  <a
+                    href="mailto:administracion@rancholabendicion.com.mx"
+                    class="contacto-link"
+                  >
+                    administracion<wbr />@rancholabendicion.com.mx
+                  </a>
+                </div>
+              </article>
             </div>
           </div>
         </div>
@@ -156,23 +1022,45 @@
     <!-- Pie de página (Footer) -->
     <footer class="bg-dark text-light py-4 mt-auto">
       <div class="container">
-        <div class="row align-items-center">
-          <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-            <p class="mb-0">
+        <div class="row align-items-center gy-3">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-1">
               &copy; <span id="anio-actual"></span> Rancho la bendición. Todos
               los derechos reservados.
             </p>
+            <div class="footer-legal-links">
+              <a href="pages/aviso-de-privacidad.html">Aviso de Privacidad</a>
+              <span aria-hidden="true">&middot;</span>
+              <a href="pages/terminos-y-condiciones.html"
+                >Términos y Condiciones</a
+              >
+            </div>
           </div>
           <div class="col-md-6 text-center text-md-end">
             <!-- Redes Sociales -->
-            <a href="#" class="text-light me-3 text-decoration-none"
-              ><i class="bi bi-twitter-x fs-5"></i
+            <a
+              href="https://wa.me/523321838466"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp Rancho la Bendición"
+              class="text-light me-3 text-decoration-none"
+              ><i class="bi bi-whatsapp fs-5"></i
             ></a>
-            <a href="#" class="text-light me-3 text-decoration-none"
-              ><i class="bi bi-github fs-5"></i
+            <a
+              href="https://www.instagram.com/rancholabendicion.mx/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram Rancho la Bendición"
+              class="text-light me-3 text-decoration-none"
+              ><i class="bi bi-instagram fs-5"></i
             ></a>
-            <a href="#" class="text-light text-decoration-none"
-              ><i class="bi bi-linkedin fs-5"></i
+            <a
+              href="https://www.tiktok.com/@rancholabendicionmex"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok Rancho la Bendición"
+              class="text-light text-decoration-none"
+              ><i class="bi bi-tiktok fs-5"></i
             ></a>
           </div>
         </div>
@@ -182,7 +1070,7 @@
     <!-- Bootstrap JS Bundle con Popper (Necesario para modales, tooltips, dropdowns y menú colapsable) -->
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YvpcrYf0tY3lHB60NNkmxc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
       crossorigin="anonymous"
     ></script>
 
@@ -192,7 +1080,54 @@
       document.getElementById("anio-actual").textContent =
         new Date().getFullYear();
 
-      // Aquí puedes agregar la lógica de JavaScript para tu proyecto
+      // Lightbox para la galería de actividades del rancho
+      const galeriaItems = Array.from(
+        document.querySelectorAll("#galeria-actividades .galeria-item")
+      );
+      const lightbox = document.getElementById("ranchoLightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxCaption = document.getElementById("lightboxCaption");
+      let lightboxIndex = 0;
+
+      function abrirLightbox(idx) {
+        lightboxIndex = (idx + galeriaItems.length) % galeriaItems.length;
+        const item = galeriaItems[lightboxIndex];
+        lightboxImg.src = item.dataset.src;
+        lightboxImg.alt = item.querySelector("img").alt;
+        lightboxCaption.textContent = item.dataset.caption || "";
+        lightbox.hidden = false;
+        document.body.style.overflow = "hidden";
+      }
+
+      function cerrarLightbox() {
+        lightbox.hidden = true;
+        document.body.style.overflow = "";
+      }
+
+      galeriaItems.forEach((item, idx) => {
+        item.addEventListener("click", () => abrirLightbox(idx));
+      });
+
+      document
+        .getElementById("lightboxClose")
+        .addEventListener("click", cerrarLightbox);
+      document
+        .getElementById("lightboxPrev")
+        .addEventListener("click", () => abrirLightbox(lightboxIndex - 1));
+      document
+        .getElementById("lightboxNext")
+        .addEventListener("click", () => abrirLightbox(lightboxIndex + 1));
+
+      lightbox.addEventListener("click", (e) => {
+        if (e.target === lightbox) cerrarLightbox();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (lightbox.hidden) return;
+        if (e.key === "Escape") cerrarLightbox();
+        if (e.key === "ArrowLeft") abrirLightbox(lightboxIndex - 1);
+        if (e.key === "ArrowRight") abrirLightbox(lightboxIndex + 1);
+      });
     </script>
   </body>
 </html>

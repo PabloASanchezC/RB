@@ -42,40 +42,56 @@
   box-sizing: border-box;
 }
 
+html {
+  font-size: 100%;
+}
+
 body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
   background-color: var(--color-lona);
+  font-size: 1rem;
 }
 
 .navbar {
   background-color: var(--color-lona);
   font-family: "Montserrat", sans-serif;
-  height: 100px;
+  min-height: 5rem;
 }
 
 .navbar-brand img {
-  height: 80px;
+  height: 4rem;
 }
 
 .navbar-nav {
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 500;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    padding: 0.75rem 0 1.25rem;
+  }
+
+  .navbar-nav .nav-link {
+    padding-block: 0.6rem;
+  }
 }
 
 nav .btn {
   background-color: var(--color-bronce);
-  color:#ffffff;
+  color: #ffffff;
+  font-size: 0.9375rem;
   font-weight: 600;
   border: none;
-  border-radius: 16px;
-  padding: 12px 20px;
+  border-radius: 1rem;
+  padding: 0.75rem 1.25rem;
 }
 
 nav .btn:hover {
   background-color: var(--color-bronce-hover);
-  color:#ffffff;
+  color: #ffffff;
 }
 
 main {
@@ -84,59 +100,73 @@ main {
 
 .hero {
   display: flex;
-  flex-direction: row;
-  justify-content: flex-end;
+  align-items: center;
+  min-height: clamp(24rem, 55vh, 31.25rem);
+  padding: clamp(2.5rem, 6vw, 4rem) clamp(1.25rem, 4vw, 2.5rem);
   background-image:
-    radial-gradient(
-      ellipse 75% 220% at 88% 50%,
-      rgba(var(--color-lona-rgb), 1) 30%,
-      rgba(var(--color-lona-rgb), 0) 80%
+    linear-gradient(
+      to bottom,
+      rgba(var(--color-lona-rgb), 0.78),
+      rgba(var(--color-lona-rgb), 0.9)
     ),
-    url("../assets/images/fondohero.png");
+    url("../assets/images/fondohero.webp");
   background-size: cover;
   background-position: center;
-  height: 500px;
 }
 
 .hero-content {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: flex-end;
-  width: 50vw;
-  padding: 0 40px;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 38rem;
+  margin-inline: auto;
 }
 
 .hero-h1 {
   font-family: "Great Vibes", cursive;
-  font-size: 72px;
-  text-align: end;
+  font-size: clamp(2.75rem, 5vw + 1.25rem, 4.5rem);
+  line-height: 1.15;
+  padding-inline: 0.25rem;
   color: var(--color-bronce);
+  margin: 0;
 }
 
 .hero-p {
   font-family: "Merriweather", serif;
-  font-size: 18px;
-  text-align: end;
+  font-size: clamp(0.95rem, 0.5vw + 0.85rem, 1.125rem);
   color: var(--color-carbon);
-  width: 85%;
-  line-height: 160%;
+  max-width: 46ch;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1rem;
+  width: 100%;
+  margin-top: 0.5rem;
 }
 
 .hero .btn {
   font-family: "Montserrat", sans-serif;
   background-color: var(--color-bronce);
-  color:#ffffff;
-  font-size: 16px;
+  color: #ffffff;
+  font-size: clamp(0.9375rem, 0.25vw + 0.875rem, 1rem);
   font-weight: 600;
   border: none;
-  border-radius: 16px;
-  padding: 12px 20px;
+  border-radius: 1rem;
+  padding: 0.75rem 1.25rem;
 }
 
 .hero .btn:hover {
   background-color: var(--color-bronce-hover);
-  color:#ffffff;
+  color: #ffffff;
 }
 
 .hero .btn-secondary-RB {
@@ -145,6 +175,49 @@ main {
 
 .hero .btn-secondary-RB:hover {
   background-color: var(--color-agave-hover);
+}
+
+@media (max-width: 575.98px) {
+  .hero-actions .btn {
+    width: 100%;
+    max-width: 18rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .navbar {
+    min-height: 6.25rem;
+  }
+
+  .navbar-brand img {
+    height: 5rem;
+  }
+
+  .hero {
+    min-height: 31.25rem;
+    background-image:
+      radial-gradient(
+        ellipse 75% 220% at 88% 50%,
+        rgba(var(--color-lona-rgb), 1) 30%,
+        rgba(var(--color-lona-rgb), 0) 80%
+      ),
+      url("../assets/images/fondohero.webp");
+  }
+
+  .hero-content {
+    align-items: flex-end;
+    text-align: end;
+    max-width: 36rem;
+    margin-inline: auto 0;
+  }
+
+  .hero-p {
+    max-width: 42ch;
+  }
+
+  .hero-actions {
+    justify-content: flex-end;
+  }
 }
 
 .img-card {
@@ -156,7 +229,18 @@ main {
 }
 
 .img-restaurant {
-  background-image: url("../assets/images/buffet.png");
+  background-image: url("../assets/images/restaurante-terraza.webp");
+  background-position: center 45%;
+}
+
+.img-glamping {
+  background-image: url("../assets/images/glamping.webp");
+  background-position: center 35%;
+}
+
+.img-bar {
+  background-image: url("../assets/images/bar-rancho.webp");
+  background-position: center 40%;
 }
 
 .card-body-RB {
@@ -164,33 +248,1555 @@ main {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
-  padding-bottom: 8px;
+  height: 100%;
+  padding-bottom: 16px;
 }
 
 .card-h3 {
-  font-size: 20px;
+  font-size: clamp(1.125rem, 0.5vw + 1rem, 1.25rem);
   font-weight: 600;
   margin: 0;
 }
 
 .card-p {
-  font-size: 16px;
+  font-size: clamp(0.9375rem, 0.25vw + 0.875rem, 1rem);
   font-weight: 500;
   width: 70%;
   margin: 0;
 }
 
 .card-body-RB .btn-secondary-RB {
+  margin-top: auto;
   width: fit-content;
   font-family: "Montserrat", sans-serif;
   background-color: var(--color-agave);
-  color:#ffffff;
-  font-size: 16px;
+  color: #ffffff;
+  font-size: clamp(0.9375rem, 0.25vw + 0.875rem, 1rem);
   font-weight: 600;
   border: none;
-  border-radius: 16px;
-  padding: 12px 20px;
-  line-height: 100%;
+  border-radius: 1rem;
+  padding: 0.75rem 1.25rem;
+  line-height: 1;
+}
+
+.card-body-RB .btn-secondary-RB:hover {
+  background-color: var(--color-agave-hover);
+  color: #ffffff;
+}
+
+/* === Sección Ubicación (Mapa) === */
+.mapa-section {
+  background-color: var(--bg-section-alt);
+}
+
+.mapa-section-light {
+  background-color: var(--bg-page);
+}
+
+/* === Sección Actividades en el Rancho === */
+.actividades-section {
+  background-color: var(--bg-section-alt);
+}
+
+.actividades-header {
+  max-width: 44rem;
+  margin: 0 auto 2.5rem;
+}
+
+.actividades-intro {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.95rem, 0.35vw + 0.85rem, 1.0625rem);
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.actividad-card {
+  height: 100%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-borde);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.actividad-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.actividad-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.actividad-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.875rem;
+  background-color: var(--bg-page);
+  border: 1px solid var(--color-borde);
+  color: var(--color-bronce);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+}
+
+.actividad-badge {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--badge-accent-bg);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.actividad-h3 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.05rem, 0.4vw + 0.95rem, 1.15rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin: 0;
+}
+
+.actividad-p {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.9rem, 0.2vw + 0.85rem, 0.95rem);
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.eventos-banner {
+  margin-top: 2rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-borde);
+  border-left: 4px solid var(--color-atardecer);
+  border-radius: 1rem;
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.eventos-banner-h3 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.1rem, 1vw + 0.9rem, 1.35rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin-bottom: 0.3rem;
+}
+
+.eventos-banner-p {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.9rem, 0.25vw + 0.85rem, 0.975rem);
+  color: var(--text-secondary);
+}
+
+@media (min-width: 768px) {
+  .eventos-banner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .eventos-banner .btn {
+    flex-shrink: 0;
+  }
+}
+
+.actividades-galeria {
+  margin-top: 3rem;
+}
+
+.actividades-galeria-head {
+  max-width: 40rem;
+  margin: 0 auto 1.75rem;
+}
+
+.actividades-galeria-h3 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.3rem, 1.5vw + 0.9rem, 1.75rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin-bottom: 0.5rem;
+}
+
+.actividades-galeria-sub {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.9rem, 0.25vw + 0.85rem, 1rem);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.actividades-galeria-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 576px) {
+  .actividades-galeria-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .actividades-galeria-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.galeria-item {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  border: 1px solid var(--color-borde);
+  border-radius: 1rem;
+  overflow: hidden;
+  background-color: var(--color-carbon);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+}
+
+.galeria-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.35s ease;
+}
+
+.galeria-item img.galeria-pos-top {
+  object-position: center 22%;
+}
+
+.galeria-item:hover img {
+  transform: scale(1.05);
+}
+
+.galeria-item-label {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 1.5rem 0.875rem 0.65rem;
+  background: linear-gradient(to top, rgba(43, 38, 36, 0.82), transparent);
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.rancho-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1080;
+  background-color: rgba(20, 17, 16, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.rancho-lightbox[hidden] {
+  display: none;
+}
+
+.lightbox-figure {
+  margin: 0;
+  max-width: min(92vw, 64rem);
+  max-height: 86vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.lightbox-figure img {
+  max-width: 100%;
+  max-height: 76vh;
+  object-fit: contain;
+  border-radius: 0.75rem;
+}
+
+.lightbox-figure figcaption {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.95rem;
+  color: var(--color-lona);
+  text-align: center;
+}
+
+.lightbox-close,
+.lightbox-nav {
+  position: absolute;
+  border: none;
+  border-radius: 50%;
+  width: 2.75rem;
+  height: 2.75rem;
+  background-color: rgba(249, 247, 242, 0.16);
+  color: #ffffff;
+  font-size: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.lightbox-close:hover,
+.lightbox-nav:hover {
+  background-color: rgba(249, 247, 242, 0.3);
+}
+
+.lightbox-close {
+  top: 1.25rem;
+  right: 1.25rem;
+}
+
+.lightbox-nav {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.lightbox-nav.prev {
+  left: 1rem;
+}
+
+.lightbox-nav.next {
+  right: 1rem;
+}
+
+.mapa-etiqueta {
+  display: inline-block;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-atardecer);
+  margin-bottom: 0.5rem;
+}
+
+.mapa-h2 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.5rem, 2.2vw + 1rem, 2.25rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-bronce);
+  margin-bottom: 1rem;
+}
+
+.mapa-p {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.95rem, 0.35vw + 0.85rem, 1.0625rem);
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.mapa-btn {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--btn-primary-bg);
+  color: #ffffff;
+  font-size: clamp(0.9375rem, 0.25vw + 0.875rem, 1rem);
+  font-weight: 600;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.75rem 1.25rem;
+}
+
+.mapa-btn:hover {
+  background-color: var(--btn-primary-hover);
+  color: #ffffff;
+}
+
+.mapa-wrapper {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  min-height: 18rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-md);
+}
+
+.mapa-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (min-width: 992px) {
+  .mapa-wrapper {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+/* === Sección de Testimonios (Google Maps) === */
+.testimonios-section {
+  background-color: var(--bg-section-alt);
+}
+
+.testimonio-card {
+  height: 100%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-borde);
+  border-radius: 1rem;
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.testimonio-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.testimonio-stars {
+  display: inline-flex;
+  gap: 0.2rem;
+  color: #e09f3e;
+  font-size: 0.95rem;
+}
+
+.testimonio-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-bronce);
+  background-color: var(--bg-section-alt);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.testimonio-quote {
+  font-family: "Merriweather", serif;
+  font-size: clamp(0.9rem, 0.25vw + 0.84rem, 0.975rem);
+  line-height: 1.65;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.testimonio-footer {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-borde);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.testimonio-footer i {
+  color: var(--color-agave);
+}
+
+.testimonio-maps-btn {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--btn-secondary-bg);
+  color: #ffffff;
+  font-size: clamp(0.9375rem, 0.25vw + 0.875rem, 1rem);
+  font-weight: 600;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.75rem 1.35rem;
+}
+
+.testimonio-maps-btn:hover {
+  background-color: var(--btn-secondary-hover);
+  color: #ffffff;
+}
+
+/* === Sección de Contacto === */
+.contacto-section {
+  background-color: var(--bg-section-alt);
+}
+
+.contacto-card {
+  height: 100%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-borde);
+  border-radius: 1rem;
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.contacto-head {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.contacto-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.875rem;
+  background-color: var(--bg-page);
+  border: 1px solid var(--color-borde);
+  color: var(--color-agave-hover);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.contacto-h3 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.05rem, 0.4vw + 0.95rem, 1.2rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin: 0;
+}
+
+.contacto-p {
+  font-size: clamp(0.875rem, 0.2vw + 0.825rem, 0.95rem);
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.contacto-links {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-borde);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.contacto-link {
+  font-size: clamp(0.85rem, 0.35vw + 0.78rem, 0.95rem);
+  font-weight: 600;
+  color: var(--color-bronce);
+  text-decoration: none;
+  overflow-wrap: break-word;
+}
+
+.contacto-link:hover {
+  color: var(--color-bronce-hover);
+  text-decoration: underline;
+}
+
+.contacto-sublink {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-agave-hover);
+  text-decoration: none;
+}
+
+.contacto-sublink:hover {
+  color: var(--color-bronce);
+  text-decoration: underline;
+}
+
+/* === Banner de Bebidas Artesanales (Sotol 1709 + Cerveza Artesanal) === */
+.aliados-section {
+  background-color: var(--bg-page);
+}
+
+.aliados-head {
+  margin-bottom: 1.75rem;
+}
+
+.aliados-h2 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.3rem, 1.5vw + 0.9rem, 1.75rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin: 0;
+}
+
+.aliado-card {
+  height: 100%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-borde);
+  border-radius: 1rem;
+  padding: clamp(1.25rem, 2.5vw, 1.65rem);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  font-family: "Montserrat", sans-serif;
+}
+
+.aliado-card-slot {
+  border-style: dashed;
+  background-color: rgba(255, 255, 255, 0.72);
+}
+
+.aliado-top {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.aliado-monogram,
+.aliado-icon {
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.aliado-monogram {
+  background-color: var(--color-carbon);
+  color: var(--color-lona);
+  font-family: "Merriweather", serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.aliado-icon {
+  background-color: var(--bg-page);
+  border: 1px solid var(--color-borde);
+  color: var(--color-atardecer);
+  font-size: 1.35rem;
+}
+
+.aliado-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-agave-hover);
+  margin-bottom: 0.15rem;
+}
+
+.aliado-title {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.1rem, 0.5vw + 0.95rem, 1.25rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin: 0;
+}
+
+.aliado-desc {
+  font-size: clamp(0.875rem, 0.2vw + 0.825rem, 0.9375rem);
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.aliado-card-media {
+  padding: 0;
+  overflow: hidden;
+  flex-direction: column;
+  gap: 0;
+}
+
+.aliado-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: var(--color-carbon);
+  overflow: hidden;
+}
+
+.aliado-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.aliado-photo img.aliado-photo-top {
+  object-position: center 22%;
+}
+
+.aliado-photo img.aliado-photo-center {
+  object-position: center 45%;
+}
+
+.aliado-body {
+  padding: clamp(1.25rem, 2.5vw, 1.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  flex: 1;
+}
+
+.aliado-footer {
+  margin-top: auto;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--color-borde);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.aliado-sublink {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-agave-hover);
+  text-decoration: none;
+}
+
+.aliado-sublink:hover {
+  color: var(--color-bronce);
+  text-decoration: underline;
+}
+
+.aliado-link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-bronce);
+  text-decoration: none;
+}
+
+.aliado-link:hover {
+  color: var(--color-bronce-hover);
+  text-decoration: underline;
+}
+
+.aliado-slot-note {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.aliados-legal {
+  margin-top: 1.25rem;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+/* === Enlaces legales en Footer === */
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+}
+
+.footer-legal-links a {
+  color: rgba(249, 247, 242, 0.78);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-legal-links a:hover {
+  color: var(--color-atardecer);
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .footer-legal-links {
+    justify-content: flex-start;
+  }
+}
+
+/* === Páginas Legales (Aviso de Privacidad / Términos y Condiciones) === */
+.legal-header {
+  background-color: var(--bg-section-alt);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.legal-back {
+  display: inline-flex;
+  align-items: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-agave);
+  text-decoration: none;
+  margin-bottom: 0.75rem;
+}
+
+.legal-back:hover {
+  color: var(--color-agave-hover);
+  text-decoration: underline;
+}
+
+.legal-h1 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.75rem, 3vw + 1rem, 2.75rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.legal-meta {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.legal-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-borde);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-sm);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  max-width: 56rem;
+  margin-inline: auto;
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.95rem, 0.25vw + 0.875rem, 1rem);
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.legal-card p,
+.legal-card ul {
+  margin-bottom: 1rem;
+}
+
+.legal-card ul {
+  padding-left: 1.25rem;
+}
+
+.legal-card li {
+  margin-bottom: 0.5rem;
+}
+
+.legal-card a {
+  color: var(--color-bronce);
+  font-weight: 600;
+}
+
+.legal-card a:hover {
+  color: var(--color-bronce-hover);
+}
+
+.legal-h2 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.15rem, 1vw + 0.95rem, 1.375rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.legal-notice {
+  background-color: var(--bg-section-alt);
+  border-left: 4px solid var(--color-atardecer);
+  border-radius: 0.5rem;
+  padding: 0.875rem 1rem;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.legal-placeholder {
+  background-color: rgba(216, 140, 100, 0.2);
+  color: var(--color-bronce);
+  padding: 0.05rem 0.35rem;
+  border-radius: 0.25rem;
+  font-weight: 600;
+}
+
+/* === Página de Reservación === */
+.reserva-card,
+.reserva-info {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-borde);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-sm);
+  padding: clamp(1.25rem, 3.5vw, 2.25rem);
+  font-family: "Montserrat", sans-serif;
+}
+
+.reserva-label {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.reserva-input {
+  font-size: 0.95rem;
+  border-color: var(--color-borde);
+  border-radius: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  color: var(--text-primary);
+}
+
+.reserva-input:focus {
+  border-color: var(--color-bronce);
+  box-shadow: 0 0 0 0.2rem rgba(115, 67, 41, 0.18);
+}
+
+.reserva-check {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.reserva-check a {
+  color: var(--color-bronce);
+  font-weight: 600;
+}
+
+.reserva-check a:hover {
+  color: var(--color-bronce-hover);
+}
+
+.reserva-check .form-check-input:checked {
+  background-color: var(--color-bronce);
+  border-color: var(--color-bronce);
+}
+
+.reserva-submit {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--btn-primary-bg);
+  color: #ffffff;
+  font-size: clamp(0.95rem, 0.25vw + 0.875rem, 1.05rem);
+  font-weight: 600;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.875rem 1.5rem;
+}
+
+.reserva-submit:hover {
+  background-color: var(--btn-primary-hover);
+  color: #ffffff;
+}
+
+.reserva-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.reserva-divider::before,
+.reserva-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-borde);
+}
+
+.reserva-whatsapp {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--btn-secondary-bg);
+  color: #ffffff;
+  font-size: clamp(0.95rem, 0.25vw + 0.875rem, 1.05rem);
+  font-weight: 600;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.875rem 1.5rem;
+}
+
+.reserva-whatsapp:hover {
+  background-color: var(--btn-secondary-hover);
+  color: #ffffff;
+}
+
+.reserva-alert-ok,
+.reserva-alert-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.reserva-alert-ok {
+  background-color: rgba(107, 131, 114, 0.14);
+  border: 1px solid var(--color-agave);
+}
+
+.reserva-alert-ok i {
+  color: var(--color-agave-hover);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.reserva-alert-error {
+  background-color: rgba(216, 140, 100, 0.16);
+  border: 1px solid var(--color-atardecer);
+}
+
+.reserva-alert-error i {
+  color: var(--color-bronce);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.reserva-info-h2 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.15rem, 1vw + 0.9rem, 1.35rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin-bottom: 1.25rem;
+}
+
+.reserva-info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.reserva-info-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.reserva-info-list i {
+  color: var(--color-atardecer);
+  font-size: 1.15rem;
+  margin-top: 0.15rem;
+}
+
+.reserva-info-list strong {
+  display: block;
+  color: var(--text-primary);
+  margin-bottom: 0.15rem;
+}
+
+.reserva-info-list p {
+  margin: 0;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.reserva-info-list a {
+  color: var(--color-bronce);
+  font-weight: 600;
+}
+
+/* === Página de Glampings === */
+.glamping-hero {
+  display: flex;
+  align-items: center;
+  min-height: clamp(16rem, 36vh, 22rem);
+  padding: clamp(2.5rem, 6vw, 4rem) clamp(1.25rem, 4vw, 2.5rem);
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(43, 38, 36, 0.45),
+      rgba(43, 38, 36, 0.72)
+    ),
+    url("../assets/images/glamping-exterior.webp");
+  background-size: cover;
+  background-position: center 45%;
+}
+
+.glamping-hero-content {
+  max-width: 42rem;
+  color: var(--color-lona);
+}
+
+.glamping-eyebrow {
+  display: inline-block;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-atardecer);
+  margin-bottom: 0.5rem;
+}
+
+.glamping-hero-h1 {
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(2.75rem, 5vw + 1rem, 4.25rem);
+  line-height: 1.1;
+  color: var(--color-lona);
+  margin-bottom: 0.75rem;
+}
+
+.glamping-hero-p {
+  font-family: "Merriweather", serif;
+  font-size: clamp(0.95rem, 0.4vw + 0.85rem, 1.1rem);
+  line-height: 1.6;
+  color: rgba(249, 247, 242, 0.92);
+  margin: 0;
+}
+
+.glamping-gallery:focus {
+  outline: none;
+}
+
+.glamping-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+  box-shadow: var(--shadow-md);
+  background-color: var(--color-carbon);
+}
+
+.glamping-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.35s ease;
+  will-change: transform;
+}
+
+.glamping-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+}
+
+.glamping-slide-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.glamping-slide-wide {
+  object-position: center 35%;
+}
+
+.glamping-slide-terraza {
+  object-position: center 58%;
+}
+
+.glamping-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(43, 38, 36, 0.62);
+  color: #ffffff;
+  font-size: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.glamping-nav-btn:hover {
+  background-color: rgba(43, 38, 36, 0.85);
+}
+
+.glamping-nav-btn.prev {
+  left: 0.75rem;
+}
+
+.glamping-nav-btn.next {
+  right: 0.75rem;
+}
+
+.glamping-counter {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  z-index: 2;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: rgba(43, 38, 36, 0.7);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.glamping-thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(4.5rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.875rem;
+}
+
+.glamping-thumb {
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.glamping-thumb:hover,
+.glamping-thumb.active {
+  opacity: 1;
+  border-color: var(--color-bronce);
+}
+
+.glamping-thumb img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.glamping-detail-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-borde);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-sm);
+  padding: clamp(1.5rem, 3.5vw, 2.25rem);
+  font-family: "Montserrat", sans-serif;
+}
+
+.glamping-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-bronce);
+  background-color: var(--bg-section-alt);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  margin-bottom: 0.75rem;
+}
+
+.glamping-title {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.5rem, 2vw + 0.9rem, 2rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin-bottom: 1rem;
+}
+
+.glamping-price-box {
+  background-color: var(--bg-page);
+  border: 1px solid var(--color-borde);
+  border-radius: 0.875rem;
+  padding: 1rem 1.125rem;
+  margin-bottom: 1.25rem;
+}
+
+.glamping-price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.4rem;
+}
+
+.glamping-currency {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.glamping-price strong {
+  font-size: clamp(1.65rem, 2vw + 1rem, 2.125rem);
+  font-weight: 700;
+  color: var(--color-carbon);
+  line-height: 1.1;
+}
+
+.glamping-unit {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.glamping-deposit {
+  font-size: 0.9rem;
+  color: var(--color-agave-hover);
+  margin: 0;
+}
+
+.glamping-facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.glamping-fact {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background-color: var(--bg-page);
+  border: 1px solid var(--color-borde);
+  border-radius: 0.75rem;
+  padding: 0.65rem 0.75rem;
+}
+
+.glamping-fact i {
+  font-size: 1.15rem;
+  color: var(--color-atardecer);
+}
+
+.glamping-fact-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  line-height: 1.2;
+}
+
+.glamping-fact strong {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.glamping-subtitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.glamping-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.glamping-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  line-height: 1.45;
+}
+
+.glamping-features i {
+  color: var(--color-agave);
+  font-size: 1.05rem;
+  margin-top: 0.1rem;
+}
+
+.glamping-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.glamping-legal-note {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin: 0;
+}
+
+.glamping-legal-note a {
+  color: var(--color-bronce);
+  font-weight: 600;
+}
+
+.glamping-cta-h2 {
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.35rem, 1.8vw + 0.9rem, 1.85rem);
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin-bottom: 0.4rem;
+}
+
+.glamping-cta-p {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.95rem, 0.3vw + 0.85rem, 1.05rem);
+  color: var(--text-secondary);
+}
+
+/* === Página de Restaurante Buffet === */
+.restaurante-hero {
+  display: flex;
+  align-items: center;
+  min-height: clamp(16rem, 36vh, 22rem);
+  padding: clamp(2.5rem, 6vw, 4rem) clamp(1.25rem, 4vw, 2.5rem);
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(43, 38, 36, 0.55),
+      rgba(43, 38, 36, 0.78)
+    ),
+    url("../assets/images/buffet-guisados.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.galeria-caption {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0.75rem 0 0;
+  line-height: 1.45;
+}
+
+.buffet-prices-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.buffet-price-item {
+  background-color: var(--bg-page);
+  border: 1px solid var(--color-borde);
+  border-radius: 0.875rem;
+  padding: 0.9rem 1rem;
+  text-align: center;
+}
+
+.buffet-price-item strong {
+  display: block;
+  font-size: clamp(1.6rem, 2vw + 1rem, 2rem);
+  font-weight: 700;
+  color: var(--color-carbon);
+  line-height: 1.15;
+  margin-top: 0.15rem;
+}
+
+/* === Página de Bar === */
+.bar-hero {
+  display: flex;
+  align-items: center;
+  min-height: clamp(16rem, 36vh, 22rem);
+  padding: clamp(2.5rem, 6vw, 4rem) clamp(1.25rem, 4vw, 2.5rem);
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(43, 38, 36, 0.55),
+      rgba(43, 38, 36, 0.8)
+    ),
+    url("../assets/images/bar-rancho.webp");
+  background-size: cover;
+  background-position: center 40%;
+}
+
+.bar-media-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 576px) {
+  .bar-media-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.bar-photo-wide,
+.bar-photo-tall {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1rem;
+  border: 1px solid var(--color-borde);
+  box-shadow: var(--shadow-md);
+}
+
+.bar-photo-wide {
+  aspect-ratio: 4 / 3;
+}
+
+.bar-photo-tall {
+  aspect-ratio: 3 / 4;
+}
+
+.bar-bottle-frame {
+  max-width: 21rem;
+  margin-inline: auto;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+  box-shadow: var(--shadow-md);
+}
+
+.bar-bottle-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bar-lead {
+  font-size: clamp(0.95rem, 0.3vw + 0.86rem, 1.02rem);
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.bar-style-box {
+  height: 100%;
+  background-color: var(--bg-page);
+  border: 1px solid var(--color-borde);
+  border-radius: 0.875rem;
+  padding: 1rem 1.1rem;
+}
+
+.bar-style-box h3 {
+  font-family: "Merriweather", serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-bronce);
+  margin: 0.15rem 0 0.5rem;
+}
+
+.bar-style-box p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.bar-notes-list {
+  padding-left: 1.15rem;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
 }

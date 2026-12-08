@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Restaurante Buffet Ranchero en Rancho la Bendición, Ixtlahuacán de los Membrillos. Adultos $300 MXN, Niños $150 MXN. Guisados, chilaquiles, café de olla, pan dulce y más."
+    />
+    <link rel="icon" href="../assets/images/icon.ico" sizes="any" />
+    <title>Restaurante Buffet | Rancho la Bendición</title>
+
+    <!-- Bootstrap CSS v5.3 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navegación (Header) -->
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html">
+          <img
+            src="../assets/images/logoh.webp"
+            alt="Logo Rancho la bendición"
+            class="img-fluid"
+          />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuNavegacion"
+          aria-controls="menuNavegacion"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuNavegacion">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="glampings.html">Glampings</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="restaurante.html"
+                >Restaurante</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="bar.html">Bar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html#contacto">Contacto</a>
+            </li>
+          </ul>
+          <div class="d-flex ms-lg-3 mt-3 mt-lg-0">
+            <a href="reservar.html?servicio=restaurante" class="btn w-100"
+              >RESERVAR</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main>
+      <!-- Encabezado Restaurante -->
+      <section class="restaurante-hero">
+        <div class="container">
+          <div class="glamping-hero-content">
+            <span class="glamping-eyebrow">Buena comida · Familia · Naturaleza</span>
+            <h1 class="glamping-hero-h1">Restaurante Buffet</h1>
+            <p class="glamping-hero-p">
+              Disfruta de nuestro buffet ranchero con guisados tradicionales en
+              barro, chilaquiles, pan dulce, café de olla y cortes a la leña en
+              Ixtlahuacán de los Membrillos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galería e información del Buffet -->
+      <section class="py-5">
+        <div class="container py-2">
+          <div class="row g-4 g-lg-5 align-items-start">
+            <!-- Galería interactiva -->
+            <div class="col-lg-7">
+              <div
+                id="galeriaBuffet"
+                class="glamping-gallery"
+                tabindex="0"
+                aria-roledescription="carousel"
+                aria-label="Galería de fotos del Restaurante Buffet"
+              >
+                <div class="glamping-stage">
+                  <div class="glamping-track" id="buffetTrack">
+                    <div
+                      class="glamping-slide"
+                      data-caption="Terraza al aire libre del restaurante rodeada de árboles y naturaleza"
+                    >
+                      <img
+                        src="../assets/images/restaurante-terraza.webp"
+                        class="glamping-slide-img"
+                        alt="Terraza al aire libre del Restaurante Buffet en Rancho la Bendición"
+                      />
+                    </div>
+                    <div
+                      class="glamping-slide"
+                      data-caption="Barra de guisados calientes: bistec a la mexicana, lengua en salsa verde, chicharrón, carne con chile y frijoles refritos"
+                    >
+                      <img
+                        src="../assets/images/buffet-guisados.webp"
+                        class="glamping-slide-img"
+                        alt="Barra de guisados calientes del buffet en Rancho la Bendición"
+                      />
+                    </div>
+                    <div
+                      class="glamping-slide"
+                      data-caption="Estación de chilaquiles en cazuelas de barro con salsa verde, roja, queso fresco y crema"
+                    >
+                      <img
+                        src="../assets/images/buffet-chilaquiles.webp"
+                        class="glamping-slide-img"
+                        alt="Estación de chilaquiles con salsas en cazuelas de barro"
+                      />
+                    </div>
+                    <div
+                      class="glamping-slide"
+                      data-caption="Pan dulce tradicional, café de olla en jarritos de barro, yogurt y cereales"
+                    >
+                      <img
+                        src="../assets/images/buffet-pan-cafe.webp"
+                        class="glamping-slide-img"
+                        alt="Pan dulce, jarritos de barro, olla de café y yogurt"
+                      />
+                    </div>
+                    <div
+                      class="glamping-slide"
+                      data-caption="Fruta fresca de temporada, pan dulce de rancho y yogurt natural y de fresa"
+                    >
+                      <img
+                        src="../assets/images/buffet-frutas-postres.webp"
+                        class="glamping-slide-img"
+                        alt="Barra de fruta fresca, pan dulce y yogurt en cazuelas de barro"
+                      />
+                    </div>
+                    <div
+                      class="glamping-slide"
+                      data-caption="Salsas caseras en barro, limones, cebolla, chile de árbol y pan dulce"
+                    >
+                      <img
+                        src="../assets/images/buffet-salsas.webp"
+                        class="glamping-slide-img"
+                        alt="Salsas caseras en cazuelas de barro sobre mantel mexicano"
+                      />
+                    </div>
+                    <div
+                      class="glamping-slide"
+                      data-caption="Tacos al pastor con piña asada, cilantro y cebolla"
+                    >
+                      <img
+                        src="../assets/images/buffet-tacos-pastor.webp"
+                        class="glamping-slide-img"
+                        alt="Tacos al pastor con piña asada"
+                      />
+                    </div>
+                    <div
+                      class="glamping-slide"
+                      data-caption="Cortes y chorizo en espadas asados a la leña con piña"
+                    >
+                      <img
+                        src="../assets/images/buffet-espadas.webp"
+                        class="glamping-slide-img"
+                        alt="Cortes y chorizo en espadas a la leña con piña"
+                      />
+                    </div>
+                  </div>
+
+                  <button
+                    type="button"
+                    class="glamping-nav-btn prev"
+                    id="buffetPrev"
+                    aria-label="Foto anterior"
+                  >
+                    <i class="bi bi-chevron-left" aria-hidden="true"></i>
+                  </button>
+                  <button
+                    type="button"
+                    class="glamping-nav-btn next"
+                    id="buffetNext"
+                    aria-label="Siguiente foto"
+                  >
+                    <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                  </button>
+
+                  <span
+                    class="glamping-counter"
+                    id="buffetCounter"
+                    aria-live="polite"
+                    >1 / 8</span
+                  >
+                </div>
+
+                <p class="galeria-caption" id="buffetCaption">
+                  Terraza al aire libre del restaurante rodeada de árboles y
+                  naturaleza
+                </p>
+
+                <!-- Miniaturas -->
+                <div
+                  class="glamping-thumbs"
+                  role="group"
+                  aria-label="Miniaturas del restaurante"
+                >
+                  <button
+                    type="button"
+                    class="glamping-thumb active"
+                    data-slide="0"
+                    aria-label="Ver terraza del restaurante"
+                    aria-current="true"
+                  >
+                    <img
+                      src="../assets/images/restaurante-terraza.webp"
+                      alt="Miniatura terraza del restaurante"
+                    />
+                  </button>
+                  <button
+                    type="button"
+                    class="glamping-thumb"
+                    data-slide="1"
+                    aria-label="Ver guisados calientes"
+                  >
+                    <img
+                      src="../assets/images/buffet-guisados.webp"
+                      alt="Miniatura guisados"
+                    />
+                  </button>
+                  <button
+                    type="button"
+                    class="glamping-thumb"
+                    data-slide="2"
+                    aria-label="Ver chilaquiles"
+                  >
+                    <img
+                      src="../assets/images/buffet-chilaquiles.webp"
+                      alt="Miniatura chilaquiles"
+                    />
+                  </button>
+                  <button
+                    type="button"
+                    class="glamping-thumb"
+                    data-slide="3"
+                    aria-label="Ver pan dulce y café de olla"
+                  >
+                    <img
+                      src="../assets/images/buffet-pan-cafe.webp"
+                      alt="Miniatura pan dulce y café de olla"
+                    />
+                  </button>
+                  <button
+                    type="button"
+                    class="glamping-thumb"
+                    data-slide="4"
+                    aria-label="Ver frutas y postres"
+                  >
+                    <img
+                      src="../assets/images/buffet-frutas-postres.webp"
+                      alt="Miniatura frutas y postres"
+                    />
+                  </button>
+                  <button
+                    type="button"
+                    class="glamping-thumb"
+                    data-slide="5"
+                    aria-label="Ver salsas caseras"
+                  >
+                    <img
+                      src="../assets/images/buffet-salsas.webp"
+                      alt="Miniatura salsas caseras"
+                    />
+                  </button>
+                  <button
+                    type="button"
+                    class="glamping-thumb"
+                    data-slide="6"
+                    aria-label="Ver tacos al pastor"
+                  >
+                    <img
+                      src="../assets/images/buffet-tacos-pastor.webp"
+                      alt="Miniatura tacos al pastor"
+                    />
+                  </button>
+                  <button
+                    type="button"
+                    class="glamping-thumb"
+                    data-slide="7"
+                    aria-label="Ver espadas a la leña"
+                  >
+                    <img
+                      src="../assets/images/buffet-espadas.webp"
+                      alt="Miniatura espadas a la leña"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta de precios e información -->
+            <div class="col-lg-5">
+              <div class="glamping-detail-card">
+                <span class="glamping-badge">
+                  <i class="bi bi-egg-fried me-1"></i>Buffet Ranchero · Música en vivo
+                </span>
+                <h2 class="glamping-title">Restaurante Buffet</h2>
+
+                <!-- Horario oficial -->
+                <div class="glamping-price-box mb-3">
+                  <p class="glamping-deposit mb-0">
+                    <i class="bi bi-calendar-week-fill me-1"></i>
+                    <strong>Todos los domingos</strong> de
+                    <strong>8:00 a.m. a 12:00 p.m.</strong>
+                  </p>
+                </div>
+
+                <!-- Precios oficiales -->
+                <div class="buffet-prices-grid">
+                  <div class="buffet-price-item">
+                    <span class="glamping-fact-label">Adultos</span>
+                    <strong>$300</strong>
+                    <span class="glamping-unit">MXN</span>
+                  </div>
+                  <div class="buffet-price-item">
+                    <span class="glamping-fact-label">Niños</span>
+                    <strong>$150</strong>
+                    <span class="glamping-unit">MXN</span>
+                  </div>
+                </div>
+
+                <!-- Qué incluye -->
+                <h3 class="glamping-subtitle">Qué encontrarás en la barra</h3>
+                <ul class="glamping-features">
+                  <li>
+                    <i class="bi bi-check2-circle"></i>
+                    Birria, menudo, lengua en salsa verde, bistec en salsa,
+                    chicharrón, papas con chorizo, chilaquiles, frijolitos y
+                    tortillas recién hechas a mano
+                  </li>
+                  <li>
+                    <i class="bi bi-check2-circle"></i>
+                    Pajaretes de chiva y vaca
+                  </li>
+                  <li>
+                    <i class="bi bi-check2-circle"></i>
+                    Barra de frutas frescas, yogurt, cereal, pan dulce y café de
+                    olla en jarritos de barro
+                  </li>
+                  <li>
+                    <i class="bi bi-check2-circle"></i>
+                    Música en vivo en un ambiente campestre y familiar
+                  </li>
+                  <li>
+                    <i class="bi bi-check2-circle"></i>
+                    Especialidades a la leña y antojitos (espadas, tacos al
+                    pastor y lonches según disponibilidad)
+                  </li>
+                </ul>
+
+                <!-- Botones de acción -->
+                <div class="glamping-actions">
+                  <a
+                    href="reservar.html?servicio=restaurante"
+                    class="btn reserva-submit w-100"
+                  >
+                    <i class="bi bi-calendar-check me-2"></i>Reservar en el
+                    Restaurante
+                  </a>
+                  <a
+                    href="https://wa.me/523321838466?text=Hola%20Rancho%20la%20Bendici%C3%B3n%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20y%20reservar%20para%20el%20Restaurante%20Buffet."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn reserva-whatsapp w-100"
+                  >
+                    <i class="bi bi-whatsapp me-2"></i>Preguntar por WhatsApp
+                  </a>
+                </div>
+
+                <p class="glamping-legal-note">
+                  Precios expresados en MXN. Aplican restricciones. Platillos
+                  sujetos a disponibilidad del día.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Franja de ubicación -->
+      <section class="mapa-section py-5">
+        <div class="container py-2">
+          <div class="row g-4 align-items-center text-center text-md-start">
+            <div class="col-md-8">
+              <h2 class="glamping-cta-h2">
+                ¿Vienen en familia o en grupo este fin de semana?
+              </h2>
+              <p class="glamping-cta-p mb-0">
+                Te esperamos en Ixtlahuacán de los Membrillos, Jalisco para
+                disfrutar del buffet ranchero al aire libre.
+              </p>
+            </div>
+            <div class="col-md-4 text-center text-md-end">
+              <a href="../index.html#ubicacion" class="btn mapa-btn">
+                <i class="bi bi-geo-alt-fill me-2"></i>Ver cómo llegar
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página (Footer) -->
+    <footer class="bg-dark text-light py-4 mt-auto">
+      <div class="container">
+        <div class="row align-items-center gy-3">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-1">
+              &copy; <span id="anio-actual"></span> Rancho la bendición. Todos
+              los derechos reservados.
+            </p>
+            <div class="footer-legal-links">
+              <a href="aviso-de-privacidad.html">Aviso de Privacidad</a>
+              <span aria-hidden="true">&middot;</span>
+              <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
+            </div>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <a
+              href="https://wa.me/523321838466"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp Rancho la Bendición"
+              class="text-light me-3 text-decoration-none"
+              ><i class="bi bi-whatsapp fs-5"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/rancholabendicion.mx/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram Rancho la Bendición"
+              class="text-light me-3 text-decoration-none"
+              ><i class="bi bi-instagram fs-5"></i
+            ></a>
+            <a
+              href="https://www.tiktok.com/@rancholabendicionmex"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok Rancho la Bendición"
+              class="text-light text-decoration-none"
+              ><i class="bi bi-tiktok fs-5"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      document.getElementById("anio-actual").textContent =
+        new Date().getFullYear();
+
+      // Galería interactiva con flechas, miniaturas, pie de foto, teclado y swipe táctil
+      const galeria = document.getElementById("galeriaBuffet");
+      const track = document.getElementById("buffetTrack");
+      const slides = track.querySelectorAll(".glamping-slide");
+      const thumbs = galeria.querySelectorAll(".glamping-thumb");
+      const counter = document.getElementById("buffetCounter");
+      const caption = document.getElementById("buffetCaption");
+      const total = slides.length;
+      let currentIndex = 0;
+
+      function goToSlide(index) {
+        currentIndex = (index + total) % total;
+        track.style.transform = `translateX(-${currentIndex * 100}%)`;
+        counter.textContent = `${currentIndex + 1} / ${total}`;
+        caption.textContent = slides[currentIndex].dataset.caption || "";
+        thumbs.forEach((btn, idx) => {
+          const esActivo = idx === currentIndex;
+          btn.classList.toggle("active", esActivo);
+          if (esActivo) {
+            btn.setAttribute("aria-current", "true");
+          } else {
+            btn.removeAttribute("aria-current");
+          }
+        });
+      }
+
+      document
+        .getElementById("buffetPrev")
+        .addEventListener("click", () => goToSlide(currentIndex - 1));
+      document
+        .getElementById("buffetNext")
+        .addEventListener("click", () => goToSlide(currentIndex + 1));
+
+      thumbs.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          goToSlide(Number(btn.dataset.slide));
+        });
+      });
+
+      galeria.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") goToSlide(currentIndex - 1);
+        if (e.key === "ArrowRight") goToSlide(currentIndex + 1);
+      });
+
+      let touchStartX = 0;
+      track.addEventListener(
+        "touchstart",
+        (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+        },
+        { passive: true }
+      );
+      track.addEventListener(
+        "touchend",
+        (e) => {
+          const diff = e.changedTouches[0].screenX - touchStartX;
+          if (Math.abs(diff) > 40) {
+            goToSlide(diff < 0 ? currentIndex + 1 : currentIndex - 1);
+          }
+        },
+        { passive: true }
+      );
+    </script>
+  </body>
+</html>

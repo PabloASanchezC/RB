@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Solicita tu reservación de glamping, restaurante buffet o bar en Rancho la Bendición, Ixtlahuacán de los Membrillos, Jalisco."
+    />
+    <link rel="icon" href="../assets/images/icon.ico" sizes="any" />
+    <title>Reservar | Rancho la Bendición</title>
+
+    <!-- Bootstrap CSS v5.3 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navegación (Header) -->
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html">
+          <img
+            src="../assets/images/logoh.webp"
+            alt="Logo Rancho la bendición"
+            class="img-fluid"
+          />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuNavegacion"
+          aria-controls="menuNavegacion"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuNavegacion">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="glampings.html">Glampings</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="restaurante.html">Restaurante</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="bar.html">Bar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html#contacto">Contacto</a>
+            </li>
+          </ul>
+          <div class="d-flex ms-lg-3 mt-3 mt-lg-0">
+            <a href="reservar.html" class="btn w-100" aria-current="page"
+              >RESERVAR</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main>
+      <section class="legal-header py-5">
+        <div class="container">
+          <a href="../index.html" class="legal-back">
+            <i class="bi bi-arrow-left me-1"></i>Volver al inicio
+          </a>
+          <h1 class="legal-h1">Solicita tu Reservación</h1>
+          <p class="legal-meta">
+            Déjanos tus datos y nuestro equipo confirmará disponibilidad contigo
+            a la brevedad.
+          </p>
+        </div>
+      </section>
+
+      <section class="py-5">
+        <div class="container">
+          <div class="row g-4 justify-content-center">
+            <!-- Formulario FormSubmit -->
+            <div class="col-lg-8">
+              <div
+                id="alerta-enviado"
+                class="reserva-alert-ok d-none mb-4"
+                role="status"
+              >
+                <i class="bi bi-check-circle-fill me-2"></i>
+                <div>
+                  <strong>¡Solicitud enviada con éxito!</strong>
+                  <p class="mb-0">
+                    Recibimos tu solicitud de reservación. Te contactaremos muy
+                    pronto para confirmar disponibilidad.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                id="alerta-error"
+                class="reserva-alert-error d-none mb-4"
+                role="alert"
+              >
+                <i class="bi bi-exclamation-triangle-fill me-2"></i>
+                <div>
+                  <strong>No se pudo enviar por correo</strong>
+                  <p id="alerta-error-texto" class="mb-0">
+                    Ocurrió un problema temporal al enviar el formulario. Puedes
+                    intentarlo de nuevo o enviarnos tu solicitud directo por
+                    WhatsApp.
+                  </p>
+                </div>
+              </div>
+
+              <div class="reserva-card">
+                <form
+                  id="form-reserva"
+                  action="https://api.web3forms.com/submit"
+                  method="POST"
+                >
+                  <!-- Configuración de Web3Forms -->
+                  <!-- Genera tu Access Key gratis en https://web3forms.com con reservaciones@rancholabendicion.com.mx -->
+                  <input
+                    type="hidden"
+                    name="access_key"
+                    id="web3forms-key"
+                    value="56d441e5-8b99-4d65-8615-186be7d9c890"
+                  />
+                  <input
+                    type="hidden"
+                    name="subject"
+                    value="Nueva solicitud de reservación - Rancho la Bendición"
+                  />
+                  <input
+                    type="hidden"
+                    name="from_name"
+                    value="Sitio Web Rancho la Bendición"
+                  />
+                  <!-- Honeypot antispam de Web3Forms -->
+                  <input
+                    type="checkbox"
+                    name="botcheck"
+                    class="d-none"
+                    tabindex="-1"
+                    autocomplete="off"
+                  />
+
+                  <div class="row g-3">
+                    <!-- Servicio -->
+                    <div class="col-12">
+                      <label for="servicio" class="form-label reserva-label">
+                        ¿Qué deseas reservar? *
+                      </label>
+                      <select
+                        id="servicio"
+                        name="Servicio"
+                        class="form-select reserva-input"
+                        required
+                      >
+                        <option value="" selected disabled>
+                          Selecciona una opción
+                        </option>
+                        <option value="Glamping Pareja ($2,500 MXN / noche)">
+                          Glamping Pareja - 2 personas ($2,500 MXN / noche)
+                        </option>
+                        <option
+                          value="Glamping Familiar - 2 adultos + 2 menores ($4,000 MXN / noche)"
+                        >
+                          Glamping Familiar - 2 adultos + 2 menores ($4,000 MXN
+                          / noche)
+                        </option>
+                        <option value="Restaurante Buffet (Domingos, 8:00 a.m. - 12:00 p.m.)">
+                          Restaurante Buffet (Domingos, 8:00 a.m. - 12:00 p.m.)
+                        </option>
+                        <option value="Bar">Bar / Mesa</option>
+                        <option value="Glamping + Restaurante Buffet">
+                          Glamping + Restaurante Buffet
+                        </option>
+                        <option value="Posada / Evento especial">
+                          Posada / Evento especial
+                        </option>
+                      </select>
+                    </div>
+
+                    <!-- Nombre -->
+                    <div class="col-12">
+                      <label for="nombre" class="form-label reserva-label">
+                        Nombre completo *
+                      </label>
+                      <input
+                        type="text"
+                        id="nombre"
+                        name="Nombre"
+                        class="form-control reserva-input"
+                        placeholder="Tu nombre y apellidos"
+                        autocomplete="name"
+                        required
+                      />
+                    </div>
+
+                    <!-- Correo (name="email" permite Reply-To en FormSubmit) -->
+                    <div class="col-md-6">
+                      <label for="email" class="form-label reserva-label">
+                        Correo electrónico *
+                      </label>
+                      <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        class="form-control reserva-input"
+                        placeholder="tu@correo.com"
+                        autocomplete="email"
+                        required
+                      />
+                    </div>
+
+                    <!-- Teléfono / WhatsApp -->
+                    <div class="col-md-6">
+                      <label for="telefono" class="form-label reserva-label">
+                        Teléfono / WhatsApp *
+                      </label>
+                      <input
+                        type="tel"
+                        id="telefono"
+                        name="Teléfono / WhatsApp"
+                        class="form-control reserva-input"
+                        placeholder="Ej. 33 1234 5678"
+                        autocomplete="tel"
+                        required
+                      />
+                    </div>
+
+                    <!-- Fecha llegada / visita -->
+                    <div class="col-md-6">
+                      <label
+                        for="fecha-llegada"
+                        id="label-fecha-llegada"
+                        class="form-label reserva-label"
+                      >
+                        Fecha de llegada / visita *
+                      </label>
+                      <input
+                        type="date"
+                        id="fecha-llegada"
+                        name="Fecha de llegada"
+                        class="form-control reserva-input"
+                        required
+                      />
+                    </div>
+
+                    <!-- Fecha salida (solo Glamping) -->
+                    <div class="col-md-6" id="grupo-fecha-salida">
+                      <label
+                        for="fecha-salida"
+                        class="form-label reserva-label"
+                      >
+                        Fecha de salida *
+                      </label>
+                      <input
+                        type="date"
+                        id="fecha-salida"
+                        name="Fecha de salida"
+                        class="form-control reserva-input"
+                      />
+                    </div>
+
+                    <!-- Número de personas -->
+                    <div class="col-md-6">
+                      <label for="personas" class="form-label reserva-label">
+                        Número de personas *
+                      </label>
+                      <input
+                        type="number"
+                        id="personas"
+                        name="Número de personas"
+                        class="form-control reserva-input"
+                        min="1"
+                        max="50"
+                        value="2"
+                        required
+                      />
+                    </div>
+
+                    <!-- Horario aproximado -->
+                    <div class="col-md-6">
+                      <label for="horario" class="form-label reserva-label">
+                        Horario aproximado de llegada
+                      </label>
+                      <input
+                        type="time"
+                        id="horario"
+                        name="Horario aproximado"
+                        class="form-control reserva-input"
+                      />
+                    </div>
+
+                    <!-- Comentarios -->
+                    <div class="col-12">
+                      <label for="comentarios" class="form-label reserva-label">
+                        Comentarios o solicitudes especiales
+                      </label>
+                      <textarea
+                        id="comentarios"
+                        name="Comentarios"
+                        rows="4"
+                        class="form-control reserva-input"
+                        placeholder="Alergias, celebración especial, consultas sobre mascotas o cualquier detalle adicional..."
+                      ></textarea>
+                    </div>
+
+                    <!-- Aviso de privacidad y Términos -->
+                    <div class="col-12">
+                      <div class="form-check reserva-check">
+                        <input
+                          class="form-check-input"
+                          type="checkbox"
+                          id="aceptar-legal"
+                          name="Acepta Aviso de Privacidad y Términos"
+                          value="Sí"
+                          required
+                        />
+                        <label class="form-check-label" for="aceptar-legal">
+                          He leído y acepto el
+                          <a href="aviso-de-privacidad.html" target="_blank"
+                            >Aviso de Privacidad</a
+                          >
+                          y los
+                          <a href="terminos-y-condiciones.html" target="_blank"
+                            >Términos y Condiciones</a
+                          >. *
+                        </label>
+                      </div>
+                    </div>
+
+                    <!-- Botones de envío (Web3Forms + WhatsApp alternativo) -->
+                    <div class="col-12 pt-2">
+                      <button
+                        type="submit"
+                        id="btn-submit"
+                        class="btn reserva-submit w-100"
+                      >
+                        <i class="bi bi-calendar-check me-2"></i>Enviar
+                        solicitud por correo
+                      </button>
+
+                      <div class="reserva-divider" aria-hidden="true">
+                        <span>o si prefieres atención directa</span>
+                      </div>
+
+                      <button
+                        type="button"
+                        id="btn-whatsapp"
+                        class="btn reserva-whatsapp w-100"
+                      >
+                        <i class="bi bi-whatsapp me-2"></i>Enviar solicitud por
+                        WhatsApp
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- Columna lateral informativa -->
+            <div class="col-lg-4">
+              <aside class="reserva-info">
+                <h2 class="reserva-info-h2">Información útil</h2>
+                <ul class="reserva-info-list">
+                  <li>
+                    <i class="bi bi-envelope-fill"></i>
+                    <div>
+                      <strong>Confirmación por correo</strong>
+                      <p>
+                        Tu solicitud llega directo a
+                        <span>reservaciones@rancholabendicion.com.mx</span>.
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <i class="bi bi-whatsapp"></i>
+                    <div>
+                      <strong>Contacto por WhatsApp</strong>
+                      <p>
+                        ¿Tienes una duda rápida? Escríbenos directo y te
+                        atendemos por mensaje.
+                        <a
+                          id="link-whatsapp-directo"
+                          href="https://wa.me/523321838466"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="d-block mt-1"
+                          >Abrir chat (+52 33 2183 8466)</a
+                        >
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <i class="bi bi-clock-fill"></i>
+                    <div>
+                      <strong>Disponibilidad sujeta a confirmación</strong>
+                      <p>
+                        El envío del formulario no realiza ningún cargo; te
+                        confirmaremos disponibilidad y pasos para apartar tu
+                        fecha.
+                      </p>
+                    </div>
+                  </li>
+                  <li>
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <div>
+                      <strong>Ubicación</strong>
+                      <p>
+                        Ixtlahuacán de los Membrillos, Jalisco.
+                        <a href="../index.html#ubicacion">Ver mapa</a>
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página (Footer) -->
+    <footer class="bg-dark text-light py-4 mt-auto">
+      <div class="container">
+        <div class="row align-items-center gy-3">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-1">
+              &copy; <span id="anio-actual"></span> Rancho la bendición. Todos
+              los derechos reservados.
+            </p>
+            <div class="footer-legal-links">
+              <a href="aviso-de-privacidad.html">Aviso de Privacidad</a>
+              <span aria-hidden="true">&middot;</span>
+              <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
+            </div>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <a
+              href="https://wa.me/523321838466"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="WhatsApp Rancho la Bendición"
+              class="text-light me-3 text-decoration-none"
+              ><i class="bi bi-whatsapp fs-5"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/rancholabendicion.mx/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram Rancho la Bendición"
+              class="text-light me-3 text-decoration-none"
+              ><i class="bi bi-instagram fs-5"></i
+            ></a>
+            <a
+              href="https://www.tiktok.com/@rancholabendicionmex"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok Rancho la Bendición"
+              class="text-light text-decoration-none"
+              ><i class="bi bi-tiktok fs-5"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+      // === Configuración rápida ===
+      const WHATSAPP_NUMERO = "523321838466";
+
+      // Año automático en footer
+      document.getElementById("anio-actual").textContent =
+        new Date().getFullYear();
+
+      // Enlace directo de WhatsApp en la barra lateral
+      const mensajeGeneralWA =
+        "Hola Rancho la Bendición, me gustaría pedir información para hacer una reservación.";
+      document.getElementById("link-whatsapp-directo").href =
+        `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(mensajeGeneralWA)}`;
+
+      // Preseleccionar servicio si viene por query (?servicio=glamping|restaurante|bar)
+      const params = new URLSearchParams(window.location.search);
+      const servicioSelect = document.getElementById("servicio");
+      const mapaServicios = {
+        glamping: "Glamping Pareja ($2,500 MXN / noche)",
+        restaurante: "Restaurante Buffet (Domingos, 8:00 a.m. - 12:00 p.m.)",
+        bar: "Bar",
+        eventos: "Posada / Evento especial",
+      };
+      const servicioParam = (params.get("servicio") || "").toLowerCase();
+      if (mapaServicios[servicioParam]) {
+        servicioSelect.value = mapaServicios[servicioParam];
+      }
+
+      // Mostrar u ocultar fecha de salida según si incluye Glamping
+      const grupoSalida = document.getElementById("grupo-fecha-salida");
+      const fechaLlegada = document.getElementById("fecha-llegada");
+      const fechaSalida = document.getElementById("fecha-salida");
+
+      const hoy = new Date().toISOString().split("T")[0];
+      fechaLlegada.min = hoy;
+      fechaSalida.min = hoy;
+
+      function actualizarCamposFecha() {
+        const incluyeGlamping = servicioSelect.value
+          .toLowerCase()
+          .includes("glamping");
+        if (incluyeGlamping) {
+          grupoSalida.classList.remove("d-none");
+          fechaSalida.required = true;
+          fechaSalida.disabled = false;
+        } else {
+          grupoSalida.classList.add("d-none");
+          fechaSalida.required = false;
+          fechaSalida.disabled = true;
+          fechaSalida.value = "";
+        }
+      }
+
+      fechaLlegada.addEventListener("change", () => {
+        if (fechaLlegada.value) {
+          fechaSalida.min = fechaLlegada.value;
+          if (fechaSalida.value && fechaSalida.value < fechaLlegada.value) {
+            fechaSalida.value = fechaLlegada.value;
+          }
+        }
+      });
+
+      servicioSelect.addEventListener("change", actualizarCamposFecha);
+      actualizarCamposFecha();
+
+      // Envío del formulario con Web3Forms (AJAX)
+      const form = document.getElementById("form-reserva");
+      const btnSubmit = document.getElementById("btn-submit");
+      const alertaOk = document.getElementById("alerta-enviado");
+      const alertaError = document.getElementById("alerta-error");
+      const alertaErrorTexto = document.getElementById("alerta-error-texto");
+      const accessKeyInput = document.getElementById("web3forms-key");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        alertaOk.classList.add("d-none");
+        alertaError.classList.add("d-none");
+
+        if (
+          !accessKeyInput.value ||
+          accessKeyInput.value.startsWith("REEMPLAZAR_")
+        ) {
+          alertaErrorTexto.textContent =
+            "Falta configurar el access_key de Web3Forms en pages/reservar.html. Mientras tanto, puedes probar el botón de WhatsApp.";
+          alertaError.classList.remove("d-none");
+          alertaError.scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
+
+        const textoOriginal = btnSubmit.innerHTML;
+        btnSubmit.disabled = true;
+        btnSubmit.innerHTML =
+          '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Enviando solicitud...';
+
+        try {
+          const formData = new FormData(form);
+          const respuesta = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: { Accept: "application/json" },
+            body: formData,
+          });
+          const resultado = await respuesta.json();
+
+          if (respuesta.ok && resultado.success) {
+            alertaOk.classList.remove("d-none");
+            form.reset();
+            actualizarCamposFecha();
+            alertaOk.scrollIntoView({ behavior: "smooth", block: "center" });
+          } else {
+            throw new Error(resultado.message || "Error al enviar");
+          }
+        } catch (err) {
+          alertaErrorTexto.textContent =
+            "No pudimos enviar el correo en este momento. Puedes intentar de nuevo o enviarnos tu solicitud directo por WhatsApp con el botón de abajo.";
+          alertaError.classList.remove("d-none");
+          alertaError.scrollIntoView({ behavior: "smooth", block: "center" });
+        } finally {
+          btnSubmit.disabled = false;
+          btnSubmit.innerHTML = textoOriginal;
+        }
+      });
+
+      // Envío alternativo por WhatsApp con los datos que el usuario ya llenó
+      document.getElementById("btn-whatsapp").addEventListener("click", () => {
+        const servicio = servicioSelect.value;
+        const nombre = document.getElementById("nombre").value.trim();
+        const correo = document.getElementById("email").value.trim();
+        const telefono = document.getElementById("telefono").value.trim();
+        const llegada = fechaLlegada.value;
+        const salida = !fechaSalida.disabled ? fechaSalida.value : "";
+        const personas = document.getElementById("personas").value;
+        const horario = document.getElementById("horario").value;
+        const comentarios = document.getElementById("comentarios").value.trim();
+
+        const lineas = [
+          "Hola Rancho la Bendición, me gustaría solicitar una reservación:",
+        ];
+        if (servicio) lineas.push(`• Servicio: ${servicio}`);
+        if (nombre) lineas.push(`• Nombre: ${nombre}`);
+        if (telefono) lineas.push(`• Teléfono: ${telefono}`);
+        if (correo) lineas.push(`• Correo: ${correo}`);
+        if (llegada) lineas.push(`• Fecha de llegada/visita: ${llegada}`);
+        if (salida) lineas.push(`• Fecha de salida: ${salida}`);
+        if (personas) lineas.push(`• Personas: ${personas}`);
+        if (horario) lineas.push(`• Horario aproximado: ${horario}`);
+        if (comentarios) lineas.push(`• Comentarios: ${comentarios}`);
+
+        const mensaje =
+          lineas.length > 1 ? lineas.join("\n") : mensajeGeneralWA;
+        window.open(
+          `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(mensaje)}`,
+          "_blank",
+          "noopener,noreferrer"
+        );
+      });
+    </script>
+  </body>
+</html>
